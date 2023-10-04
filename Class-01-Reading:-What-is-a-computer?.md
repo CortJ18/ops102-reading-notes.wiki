@@ -1,4 +1,5 @@
-    The Chinese spy chip matters in relation to this because, receiving a real world anecdote on the importance of understanding the ways that someone can truly affect a massive amount of people, companies, or government systems through a hardware hack is extremely important.If i do not understand the components that make up a computer or how they work together how could i ever think i am competent enough to defend them.
+    
+The Chinese spy chip matters in relation to this because, receiving a real world anecdote on the importance of understanding the ways that someone can truly affect a massive amount of people, companies, or government systems through a hardware hack is extremely important.If i do not understand the components that make up a computer or how they work together how could i ever think i am competent enough to defend them.
 
 
 1. How is a hardware hack different than a software hack?
@@ -22,6 +23,6 @@
 
 Robertson, J., &amp; Riley, M. (2018, October 4). The big hack: How China used a tiny chip to infiltrate U.S. companies. Bloomberg.com. https://web.archive.org/web/20190330085155/https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies 
 
-##Things I ant to know more about 
+## Things I ant to know more about 
     * Understanding the infrastructure of how a computer comes together to deliver the front- 
       end interface we get on screen in detail
