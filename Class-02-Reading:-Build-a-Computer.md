@@ -1,4 +1,4 @@
-    This topic matters because it shows me exactly what the thought process should be when wanting to build or upgrade my PC. In excellent detail, it shows me how to look for deals and understand the reason I might need certain parts over others that way I'm not blindly buying anything unnecessary when it comes to the kind of use I'm going to be getting out of it.
+This topic matters because it shows me exactly what the thought process should be when wanting to build or upgrade my PC. In excellent detail, it shows me how to look for deals and understand the reason I might need certain parts over others that way I'm not blindly buying anything unnecessary when it comes to the kind of use I'm going to be getting out of it.
 
 1. Which is better in a CPU, more cores or higher speed? 
     * I would say cores slightly because you could overclock your PC but you can't change the 
