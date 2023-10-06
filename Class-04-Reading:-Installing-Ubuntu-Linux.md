@@ -17,5 +17,5 @@ This topic is going to serve and aid me in understanding how to use the Ubuntu O
 1. How do I install software from the command line?
     * You can install software by going to the terminal and using the command apt-get.
 
-##Things I want to know more about
+## Things I want to know more about
    * How to use the command line effectively.
