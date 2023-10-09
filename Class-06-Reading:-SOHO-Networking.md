@@ -25,3 +25,5 @@ This topic is important because it improves my understanding of the history of n
     * Yes for firmware and security vulnerabilities.
 ## Things I want to know more about
     * Networking and formatting my router to my specific needs.
+
+Jon Brodkin&nbsp; &nbsp; -&nbsp; &nbsp; Jul 1, 2016 3:45 pm UTC, SuperSpyArs Praetorian&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; jump to post, quicktekSmack-Fu Master,  in training&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; jump to post, &amp; brionlArs Praefectus&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; jump to post. (2016, July 1). The WRT54GL: A 54Mbps router from 2005 still makes millions for Linksys. Ars Technica. https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/ 
